@@ -379,8 +379,8 @@
 
   <section class="hero" style="border-top: none;">
     <div class="hero-kicker">Software Engineer · Nigeria</div>
-    <h1 class="hero-title">I build software that works <em>on its own terms</em>  offline, resilient, and built to last.</h1>
-    <p class="hero-sub">I'm a full-stack engineer working across backend systems, AI infrastructure, and security. I like taking on projects end to end  from architecture through to something people actually use  and I care more about software that holds up under real conditions than software that only works in a demo.</p>
+    <h1 class="hero-title">I build software that works <em>on its own terms</em> — offline, resilient, and built to last.</h1>
+    <p class="hero-sub">I'm a full-stack engineer working across backend systems, AI infrastructure, and security. I like taking on projects end to end — from architecture through to something people actually use — and I care more about software that holds up under real conditions than software that only works in a demo.</p>
     <div class="hero-meta">
       <span>Based in Nigeria</span>
       <span>Full-stack · AI systems · Security</span>
@@ -396,7 +396,7 @@
     <div class="eyebrow">About</div>
     <h2 class="section-title">A bit about how I got here.</h2>
     <div class="about-body">
-      <p>I've always learned best by finishing things  not tutorials, not toy examples, complete systems that real people rely on. That habit is how a school in Calabar ended up running its student records on software I built myself, and it's why my current project isn't a chatbot demo but something closer to a full operating layer.</p>
+      <p>I've always learned best by finishing things  not tutorials, not toy examples, complete systems that real people rely on. That habit is how a school in Calabar ended up running its student results on software I built myself, and it's why my current project isn't a chatbot demo but something closer to a full operating layer. Outside of code, I also run Techma Welson, a channel of short educational tech videos that I plan, script and render with my own local pipeline.</p>
       <p>Working from Nigeria has shaped the way I build more than any framework choice has. Power isn't always reliable and bandwidth isn't always cheap, so <strong>I design for offline first, local execution by default</strong>  not as a limitation to work around, but as a discipline that tends to produce better, leaner software anyway.</p>
       <p>I recently graduated and now work independently, which means I own every part of what I build  the architecture decisions, the late debugging sessions, and the parts that are unglamorous but have to be right. I'm currently deepening my security background alongside my regular project work, because I want to understand the systems I build well enough to know how they break.</p>
     </div>
@@ -423,15 +423,15 @@
       </div>
       <div class="skill-card">
         <h4>Backend</h4>
-        <p>Django &amp; Channels, Flask, PocketBase, REST &amp; WebSocket APIs</p>
+        <p>Django 5 &amp; DRF, Django Channels, Node/Express, FastAPI, Flask, PostgreSQL, Prisma, REST &amp; WebSocket APIs</p>
       </div>
       <div class="skill-card">
         <h4>AI &amp; ML</h4>
-        <p>llama.cpp, whisper.cpp, local inference, LoRA fine-tuning with Unsloth</p>
+        <p>llama.cpp, whisper.cpp, local inference, local voice cloning &amp; TTS, LoRA fine-tuning with Unsloth</p>
       </div>
       <div class="skill-card">
         <h4>Systems</h4>
-        <p>Linux (Debian), Android/Termux, device automation, MCP integrations</p>
+        <p>Linux (Debian), Android/Termux, Docker Compose, FFmpeg, uv, device automation, MCP integrations</p>
       </div>
       <div class="skill-card">
         <h4>Security</h4>
@@ -439,7 +439,7 @@
       </div>
       <div class="skill-card">
         <h4>Other</h4>
-        <p>Rust/Dioxus, PyQt6 &amp; OpenGL, systems design, hardware/robotics prototyping</p>
+        <p>React, Vite &amp; TypeScript, Rust/Dioxus, PyQt6 &amp; OpenGL, systems design, hardware/robotics prototyping</p>
       </div>
     </div>
   </section>
@@ -456,12 +456,13 @@
       </div>
       <div>
         <p class="project-desc">A local, offline capable AI assistant designed as a full "Station OS" for desktop, paired with a companion Android app  built around the idea that a personal assistant shouldn't require a constant connection to someone else's server.</p>
-        <p class="project-outcome">Currently designing the macro/protocol system and mood state machine that the assistant's expressive features : voice tone, avatar behavior  will be built on top of.</p>
+        <p class="project-outcome">Has a React chat interface with an emotion-reactive orb (eight mood states), a streaming voice pipeline, and a low-memory Rust core (sally-rs, around 6 MB of RAM when idle) with live model-provider switching. Voice in the Rust core, extra channels and the orb bridge are still being built.</p>
         <div class="project-tags">
           <span class="tag">Django + Channels</span>
           <span class="tag">llama.cpp</span>
           <span class="tag">whisper.cpp</span>
           <span class="tag">PyQt6 / OpenGL</span>
+          <span class="tag">Rust</span>
         </div>
       </div>
     </div>
@@ -473,12 +474,12 @@
         <span class="project-period">2024 — 2025</span>
       </div>
       <div>
-        <p class="project-desc">A school management portal built for a seconday institution, handling result processing and administration across five user roles and six houses, with WAEC-standard grading built in.</p>
-        <p class="project-outcome">Now in active use at the school and handed off to a member of staff to maintain going forward.</p>
+        <p class="project-desc">A results and administration portal built for a secondary school in Calabar, rebuilt from scratch as a production system: JWT sign-in, five role-based dashboards (student, teacher, head of department, admin and commandant), six houses, a WAEC-style grading engine and a head-of-department approval workflow.</p>
+        <p class="project-outcome">It grew through several versions, from a static prototype to a Node.js build to the current Django rebuild, and has been handed off to a teacher at the school to maintain.</p>
         <div class="project-tags">
-          <span class="tag">PocketBase</span>
-          <span class="tag">Role-based access</span>
-          <span class="tag">Grading systems</span>
+          <span class="tag">Django + DRF</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">React / Vite</span>
         </div>
       </div>
     </div>
@@ -486,14 +487,15 @@
     <div class="project reveal">
       <div class="project-side">
         <div class="project-title">WENET</div>
-        <span class="project-status dim">Prototype</span>
-        <span class="project-period">2023 — 2024</span>
+        <span class="project-status dim">Active</span>
+        <span class="project-period">2023 — present</span>
       </div>
       <div>
-        <p class="project-desc">A private messaging platform built solo from a single Flask application, real-time chat, contact discovery through phone matching and QR codes, and a message request flow to keep conversations consent based.</p>
-        <p class="project-outcome">A later version explored peer-to-peer payments and an admin panel with role-based access and AI-assisted moderation.</p>
+        <p class="project-desc">A private, WhatsApp-style messaging platform built solo. It began as a single Flask application and grew into an end-to-end encrypted app with real-time chat, contact discovery through phone matching and QR codes, and a message request flow to keep conversations consent based.</p>
+        <p class="project-outcome">The current version runs on Node/Express, Socket.io and PostgreSQL with a React and TypeScript front end, and I'm working on deployment and Firebase push notifications.</p>
         <div class="project-tags">
-          <span class="tag">Flask</span>
+          <span class="tag">Node + Socket.io</span>
+          <span class="tag">React + TypeScript</span>
           <span class="tag">Real-time messaging</span>
         </div>
       </div>
@@ -537,7 +539,8 @@
     <div class="eyebrow">Right now</div>
     <h2 class="section-title">What I'm focused on.</h2>
     <div class="now-card reveal">
-      <p><strong>Sally Station</strong> is my main project ,I'm heads-down on the macro/protocol system and mood state machine that the rest of the assistant's personality will be built on.</p>
+      <p><strong>Sally Station</strong> is my main project. I'm extending the low-memory Rust core and the voice and mood systems that the rest of the assistant's personality is built on.</p>
+      <p>I'm also producing <strong>Techma Welson</strong>, a series of short educational tech videos, with a local pipeline built on Python, uv and FFmpeg.</p>
       <p>Alongside that, I'm working through a structured <strong>cybersecurity and ethical hacking curriculum</strong>, because I want to build systems I can also defend.</p>
       <p>I'm also open to full-stack, backend, or AI-systems roles where I can bring that same end-to-end ownership to a team's problems.</p>
     </div>

@@ -32,9 +32,9 @@ Alongside that, I'm working through a structured **cybersecurity and ethical hac
 ### Tech Stack
 
 **AI / Voice:** `llama.cpp` `Qwen2.5` `Piper TTS` `faster-whisper` `whisper.cpp` `openWakeWord`  
-**Backend:** `Python` `Django + Channels` `FastAPI` `Flask` `PocketBase` `Node.js`  
-**Frontend / Desktop:** `PyQt6 / OpenGL` `Rust` `Dioxus` `Tailwind`  
-**Systems:** `Debian` `Linux` `Git` `Electronics / Robotics`
+**Backend:** `Python` `Django 5 + DRF` `Django Channels` `FastAPI` `Flask` `Node.js / Express` `PostgreSQL` `Prisma`  
+**Frontend / Desktop:** `React` `Vite` `TypeScript` `PyQt6 / OpenGL` `Rust` `Dioxus` `Tailwind`  
+**Systems:** `Debian` `Linux` `Docker Compose` `FFmpeg` `uv` `Git` `Electronics / Robotics`
 
 ---
 
@@ -68,25 +68,30 @@ python3 main.py # Press Enter = voice, Type = text
 
 #### 2. Sally Station — The Full Station OS
 `In development`  
-The full vision of SALLY — desktop OS + Android companion. Currently designing the macro/protocol system and mood state machine that voice tone and avatar behavior will be built on.  
-`Django + Channels` `llama.cpp` `whisper.cpp` `PyQt6 / OpenGL`
+The full vision of SALLY — desktop OS + Android companion. Includes a React chat interface with an emotion-reactive orb (8 mood states), a streaming voice pipeline, and a low-memory Rust core (`sally-rs`, ~6 MB idle RAM in a release build) with live model-provider switching. Voice in the Rust core, extra channels and the orb bridge are still in progress.  
+`Django + Channels` `llama.cpp` `whisper.cpp` `PyQt6 / OpenGL` `Rust`
 
 #### 3. School Website Portal
 `2024 — 2025 | Deployed`  
-School management portal for a secondary institution, handling result processing across five user roles and six houses, with WAEC-standard grading. Now in active use and handed off to staff.  
-`PocketBase` `Role-based access` `Grading systems`
+Results and administration portal for a secondary school in Calabar, rebuilt from scratch as a production system: JWT sign-in, five role-based dashboards (student, teacher, HOD, admin, commandant), six houses, a WAEC-style grading engine and an HOD approval workflow. Evolved from a static prototype to Node.js to the current Django rebuild, and handed off to a teacher at the school.  
+`Django 5 + DRF` `PostgreSQL` `React / Vite` `Docker Compose`
 
 #### 4. WENET
-`2023 — 2024 | Prototype`  
-Private messaging platform built solo from a single Flask app — real-time chat, contact discovery via phone matching and QR codes, consent-based message request flow. Later version explored P2P payments and admin panel with AI-assisted moderation.  
-`Flask` `Real-time messaging`
+`2023 — present | Active`  
+Private WhatsApp-style messaging platform built solo. Began as a single Flask app; now an end-to-end encrypted app with real-time chat, phone-number and QR-code contact discovery, and a consent-based message request flow. Currently working on deployment and Firebase push notifications.  
+`Node / Express` `Socket.io` `Prisma` `PostgreSQL` `React + TypeScript`
 
 #### 5. Cross-platform Browser Shell
 `2024 | Active`  
 Lightweight browser built in Rust with Dioxus, using system webview to run from single codebase on desktop and Android. Includes tab management, URL normalization, DuckDuckGo fallback.  
 `Rust` `Dioxus`
 
-#### 6. Tegy Mobile
+#### 6. Techma Welson — Educational Tech Videos
+`2026 — present | Active`  
+Short vertical educational videos on technology, produced with my own local pipeline: scripted, voiced and rendered on a Debian machine, with separate YouTube and Instagram exports. Nothing is auto-published; I review and upload each video myself.  
+`Python` `uv` `FFmpeg` `Local TTS`
+
+#### 7. Tegy Mobile
 `Prototype | Concept`  
 Remote controlled surveillance vehicle — wireless camera, night vision, electric drive in hardware design phase. Planned upgrades: autonomous navigation, GPS, obstacle avoidance.  
 `Robotics` `Electronics`
@@ -95,7 +100,7 @@ Remote controlled surveillance vehicle — wireless camera, night vision, electr
 
 ### Right Now
 
-**Main focus:** SALLY v0.35 is stable. Building v0.4 wake word "Hey SALLY" with openWakeWord + v0.5 Tauri desktop GUI + RAG over docs.
+**Main focus:** SALLY v0.35 is stable. Building v0.4 wake word "Hey SALLY" with openWakeWord + v0.5 Tauri desktop GUI + RAG over docs, and growing the low-memory Rust core for Sally Station. Also producing videos for the Techma Welson channel.
 
 **Learning:** Cybersecurity and ethical hacking — building systems I can defend.
 
@@ -108,7 +113,7 @@ Remote controlled surveillance vehicle — wireless camera, night vision, electr
 - **Email:** belovedbassey4@gmail.com
 - **Phone:** +234 707 828 7176
 - **GitHub:** github.com/Techma2004
-- **Portfolio:**https://techma2004.github.io/Techma2004/
+- **Portfolio:** https://techma2004.github.io/Techma2004/
 
 ---
 
